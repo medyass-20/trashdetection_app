@@ -1,0 +1,8 @@
+# data.yaml (dans C:\AI PROJECT\trash_detection_app\data.yaml)
+path: C:/AI PROJECT/trash_detection_app/data
+train: train/images
+val: val/images
+test: test/images
+
+nc: 1
+names: ['waste']
